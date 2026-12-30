@@ -106,3 +106,7 @@ go test -race -count=1 ./...
 ```
 
 See [verification](VERIFICATION.md) for the Linux test harness, artifact checks and optional end-to-end tests on real Apple Silicon VMs.
+
+## License
+
+CKA Lab is available under the [MIT License](LICENSE). Third-party tools and images retain their own licenses.
