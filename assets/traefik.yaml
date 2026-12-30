@@ -1,0 +1,23 @@
+image:
+  digest: sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09
+versionOverride: v3.8.3
+providers:
+  kubernetesGateway:
+    enabled: true
+  kubernetesIngress:
+    enabled: true
+gatewayClass:
+  name: traefik
+gateway:
+  name: lab
+  listeners:
+    web:
+      port: 8000
+      protocol: HTTP
+      namespacePolicy:
+        from: All
+service:
+  spec:
+    type: LoadBalancer
+deployment:
+  replicas: 1

@@ -1,0 +1,30 @@
+vmType: vz
+arch: aarch64
+cpus: 2
+memory: "@RAM@GiB"
+disk: "30GiB"
+images:
+  - location: "https://cloud-images.ubuntu.com/releases/noble/release-20261213/ubuntu-24.04-server-cloudimg-arm64.img"
+    arch: aarch64
+    digest: "sha256:ea34206e23c020547e9545654f3ac9369bfd6e02b5d29e0686b143a14cbe73a7"
+mounts: []
+user:
+  name: cka
+  home: /home/cka
+  shell: /bin/bash
+ssh:
+  loadDotSSHPubKeys: false
+  forwardAgent: false
+containerd:
+  system: false
+  user: false
+propagateProxyEnv: false
+env:
+  CKA_INSTANCE: "@TAG@"
+networks:
+  - lima: user-v2
+portForwards:
+@API@  - guestIP: "0.0.0.0"
+    guestIPMustBeZero: false
+    proto: any
+    ignore: true

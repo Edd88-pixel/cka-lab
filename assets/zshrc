@@ -1,0 +1,14 @@
+# Pas de chargement des fichiers de démarrage personnels.
+PROMPT='[cka] %% '
+RPROMPT=''
+HISTFILE="$ZDOTDIR/history"
+HISTSIZE=12000
+SAVEHIST=10000
+setopt SHARE_HISTORY HIST_IGNORE_DUPS HIST_IGNORE_SPACE HIST_FCNTL_LOCK
+export KUBE_EDITOR=vim EDITOR=vim VISUAL=vim
+alias k=kubectl
+autoload -Uz compinit
+compinit -D
+source <(kubectl completion zsh)
+compdef _kubectl k
+export VIMINIT='set nocompatible viminfofile=NONE'
