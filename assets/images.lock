@@ -1,0 +1,8 @@
+docker.io/library/busybox:1.37.0 sha256:5b0da975d434fb4475a57a353c505122dffbe8b066b7414a3a4391e20bc41028
+docker.io/rancher/local-path-provisioner:v0.0.39 sha256:1032cd465cdc5be1a30ac0516d19faa853effcb8affba6b5a3d9c71779dc54a7
+quay.io/calico/calico:v3.33.1 sha256:fc7c26a079896ada2bea3b0bd7732430e0b095a9af726ed2150fe0894d748d4b
+quay.io/calico/node:v3.33.1 sha256:1820b229f4aa6192bd2fc73930fcebd724387e6b8ff944c45061e81529bbd337
+quay.io/calico/third-party-cni-plugins:v3.33.1 sha256:3e1f07559df83c36cc3ff6db7d288e8893893ea9517434d5d9cf1e326737b6f3
+quay.io/metallb/controller:v0.16.2 sha256:34a6f107f29c4fc6e9d084a7f3bdb781aae7b5ee2b534195a2775ab68c09c503
+quay.io/metallb/speaker:v0.16.2 sha256:01666518b091a6651d68891c802db84b2219495d7e0e41c2e61c46f9976be231
+registry.k8s.io/metrics-server/metrics-server:v0.9.2 sha256:4d9d1c00911c693b5c17f5306c76955822a9c4b822ae6e8d37ff6829b5eadbd1
