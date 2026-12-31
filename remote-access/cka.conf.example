@@ -1,0 +1,10 @@
+Host cka
+    HostName REMOTE_HOST
+    User REMOTE_USER
+    Port 22
+    IdentityFile ~/.ssh/cka_remote
+    IdentitiesOnly yes
+    HostKeyAlias cka-remote
+    UserKnownHostsFile ~/.ssh/cka_remote_hosts
+    StrictHostKeyChecking yes
+    ServerAliveInterval 30

@@ -1,4 +1,19 @@
-# CKA Lab for Apple Silicon
+# CKA Lab
+
+Practice on a local cluster or reconnect to an existing Kubernetes lab from another computer.
+
+| Mode | Client | Start here |
+| --- | --- | --- |
+| Local | Apple Silicon Mac | [Install the CLI](#install), then run `cka start` |
+| Remote | Windows, Linux or macOS | [Enroll the device](remote-access/README.md), then run `ssh cka` |
+
+## Remote access
+
+Use one lab across devices. An authorized computer approves each new SSH key. The installer verifies access with `kubectl get nodes` and sets up the `cka` SSH alias. The server runs the cluster and keeps your work when you disconnect.
+
+Remote mode requires a running Linux host with SSH and a working Kubernetes context. It does not provision the server. Skip the local installation and follow the [remote setup guide](remote-access/README.md).
+
+## Local lab on Apple Silicon
 
 Practice Kubernetes administration on a Mac with a cluster you can break, repair and resume. The `cka` CLI runs Ubuntu ARM64 virtual machines through Lima and Apple's Virtualization.framework. Each node has its own kernel, systemd, kubelet and containerd.
 
@@ -6,7 +21,7 @@ Start with a working cluster, or build one yourself with kubeadm. You can SSH in
 
 [Installation](#install) • [First exercise](#diagnose-a-failed-worker) • [Operations guide](PROFILES.md) • [Versions and tests](VERIFICATION.md)
 
-## Choose a starting point
+## Choose a local profile
 
 | Command | What you can practice | VMs | RAM |
 | --- | --- | ---: | ---: |
